@@ -1,0 +1,20 @@
+@import url('fonts.css');
+/* Daedalus look: the website's ink, stone and gold; Bricolage Grotesque + JetBrains Mono. */
+[data-look='daedalus'] {
+  --x-ground: #0e1622;
+  --x-ground-image: radial-gradient(60% 55% at 78% 82%, rgba(232,176,75,.16), transparent 70%), radial-gradient(50% 50% at 10% 0%, rgba(43,87,151,.22), transparent 70%);
+  --x-panel: #16212f; --x-panel-2: #1e2b3c;
+  --x-ink: #ece6d8; --x-dim: #97a3b2; --x-line: #2a3a50;
+  --x-accent: #e8b04b; --x-accent-ink: #0e1622; --x-ring: #f4c76c;
+  --x-head-font: 'Bricolage Grotesque', system-ui, sans-serif; --x-head-weight: 700;
+  --x-head-size: 62px; --x-head-line: 1.04; --x-head-track: -0.02em; --x-head-case: none;
+  --x-hero-size: 116px; --x-hero-track: -0.03em;
+  --x-body-font: 'Bricolage Grotesque', system-ui, sans-serif;
+  --x-label-font: 'Bricolage Grotesque', system-ui, sans-serif; --x-label-weight: 600;
+  --x-mono-font: 'JetBrains Mono', ui-monospace, monospace;
+  --x-radius: 18px; --x-radius-s: 10px; --x-edge: 1px;
+  --x-shadow: 0 50px 120px -30px rgba(0,0,0,.75);
+  --x-bar: #121b27; --x-light-1: #3a4a60; --x-light-2: #3a4a60; --x-light-3: #3a4a60;
+  --x-motion: rise; --x-motion-dur: 0.6; --x-motion-dist: 30;
+  --x-cap-font: 'Bricolage Grotesque', system-ui, sans-serif; --x-cap-ink: #fff; --x-cap-word: #e8b04b; --x-cap-edge: #000;
+}

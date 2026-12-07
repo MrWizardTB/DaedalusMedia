@@ -1,0 +1,60 @@
+<!doctype html><html lang="en" data-look="daedalus"><head><meta charset="utf-8"><title>Editor keys: Alt+Enter, Ctrl+W, Search Everywhere</title>
+<link rel="stylesheet" href="/home/daedalus/.claude/skills/html-explainer-video/scripts/explainer.css"><link rel="stylesheet" href="daedalus.css"><style>
+*{box-sizing:border-box}
+.card{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;overflow:hidden;background:var(--x-ground);background-image:var(--x-ground-image);color:var(--x-ink);font-family:var(--x-body-font);padding:96px 110px;}
+.card.sq{width:1080px;height:1080px;padding:84px;justify-content:center}
+.brand{position:absolute;left:110px;bottom:64px;display:flex;align-items:center;gap:14px;color:var(--x-dim);font:600 26px var(--x-label-font)}
+.sq .brand{left:84px;bottom:56px}
+.brand img{height:40px}
+.tag{display:inline-flex;gap:10px;align-items:center;font:600 24px var(--x-label-font);color:var(--x-accent);letter-spacing:.06em;text-transform:uppercase;margin-bottom:26px}
+.tag i{width:10px;height:10px;border-radius:50%;background:var(--x-accent)}
+h1,h2{font-family:var(--x-head-font);font-weight:var(--x-head-weight);letter-spacing:var(--x-head-track);line-height:1.02;margin:0}
+h1{font-size:112px}h2{font-size:82px}
+.lead{color:var(--x-dim)}
+p.sub{font-size:34px;line-height:1.35;color:var(--x-dim);max-width:780px;margin:28px 0 0}
+.shot{position:absolute;border-radius:var(--x-radius);overflow:hidden;box-shadow:var(--x-shadow);border:1px solid var(--x-line);background:var(--x-panel)}
+.shot img{display:block;width:100%;height:auto}
+.win{background:var(--x-panel);border:1px solid var(--x-line);border-radius:var(--x-radius);box-shadow:var(--x-shadow);overflow:hidden}
+.bar{height:52px;background:var(--x-bar);display:flex;align-items:center;gap:10px;padding:0 20px;color:var(--x-dim);font:500 21px var(--x-mono-font);border-bottom:1px solid var(--x-line)}
+.bar i{width:13px;height:13px;border-radius:50%;background:var(--x-light-1)}
+.bar span{margin-left:14px}
+.mono{font-family:var(--x-mono-font)}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:10px 20px;border-radius:999px;background:var(--x-panel-2);font:600 24px var(--x-label-font)}
+.gold{color:var(--x-accent)}
+kbd{font:600 .8em var(--x-mono-font);background:var(--x-panel-2);border:1px solid var(--x-line);border-bottom-width:3px;border-radius:10px;padding:.08em .42em;color:var(--x-ink)}
+code .k{color:#c792ea}code .t{color:#82aaff}code .s{color:#c3e88d}code .f{color:#ffcb6b}code .c{color:#5d6f85}
+
+.card{background:transparent}
+.cta-url{margin-top:50px;font:500 46px var(--x-mono-font);padding:24px 34px;border:1.5px solid var(--x-accent);border-radius:16px;display:inline-block;align-self:flex-start}
+.big{font-size:150px}
+.step{display:flex;gap:22px;align-items:baseline;font-size:40px;margin-top:22px}
+.step b.n{font:700 34px var(--x-mono-font);color:var(--x-accent)}
+</style></head>
+<body><div id="stage"><section class="x-scene" id="hook"><div class="x-ground"></div><div class="card"><div class="tag"><i></i>Daedalus 5.0 Beta 2</div><h1>Three keys<br><span class="lead">to know.</span></h1>
+<div style="display:flex;gap:30px;margin-top:50px;font-size:56px"><kbd>Alt+Enter</kbd><kbd>Ctrl+W</kbd><kbd>Shift Shift</kbd></div><div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+<section class="x-scene" id="alt"><div class="x-ground"></div><div class="card"><div class="tag" data-w="0"><i></i>One</div><h2 data-w="0"><kbd>Alt</kbd>+<kbd>Enter</kbd></h2>
+<p class="sub" style="max-width:600px" data-w="3">Intention actions for the code under the caret.</p><div class="win" data-w="0" style="position:absolute;left:820px;top:50%;transform:translateY(-50%);width:990px">
+    <div class="bar"><i></i><i></i><i></i><span>main.rs</span></div>
+    <pre class="mono" style="margin:0;padding:28px 30px 240px;font-size:25px;line-height:1.7"><code><span class="k">struct</span> <span class="t">Point</span> { x: <span class="t">f64</span>, y: <span class="t">f64</span> }
+
+<span class="k">fn</span> <span class="f">main</span>() {
+    <span class="k">let</span> text = std::fs::<span class="f">read_to_string</span>(<span class="s">"p.txt"</span>).<span style="outline:1.5px solid var(--x-ring);outline-offset:4px;border-radius:3px">unwrap()</span>;
+}</code></pre>
+    <div data-w="3" style="position:absolute;left:330px;top:300px;width:600px;background:var(--x-panel-2);border:1px solid var(--x-line);border-radius:12px;box-shadow:0 30px 60px -20px #000;padding:8px;font-size:23px">
+      <div data-w="3" style="padding:12px 16px;border-radius:8px;background:rgba(232,176,75,.18)">💡 Replace .unwrap() with .expect("…")</div>
+      <div data-w="6" style="padding:12px 16px">💡 Add #[derive(Debug)]</div>
+      <div data-w="8" style="padding:12px 16px">💡 Remove redundant parentheses</div>
+    </div>
+  </div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+<section class="x-scene" id="ctrlw"><div class="x-ground"></div><div class="card"><div class="tag" data-w="0"><i></i>Two</div><h2 data-w="0"><kbd>Ctrl</kbd>+<kbd>W</kbd> <span class="lead">extends the selection.</span></h2>
+<p class="sub" data-w="5" style="max-width:900px"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>W</kbd> shrinks it, as in most IDEs.</p><p class="sub" data-w="10">Close Tab moves to <kbd>Ctrl</kbd>+<kbd>F4</kbd>.</p>
+<div class="win" data-w="0" style="position:absolute;left:1060px;top:50%;transform:translateY(-50%);width:760px"><div class="bar"><i></i><i></i><i></i><span>main.rs</span></div><pre class="mono" style="margin:0;padding:30px;font-size:27px;line-height:1.8"><code>let total = <span id="sel0"><span id="sel1">price <span id="sel2">*</span> qty</span> + tax</span>;</code></pre></div><div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+<section class="x-scene" id="search"><div class="x-ground"></div><div class="card"><div class="tag" data-w="0"><i></i>Three</div><h2 data-w="0"><kbd>Shift</kbd> <kbd>Shift</kbd></h2>
+<p class="sub" style="max-width:820px" data-w="4">Search Everywhere opens with your open files and the most used actions, and names the menu each action comes from.</p><div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+<section class="x-scene" id="end"><div class="x-ground"></div><div class="card"><div class="tag" data-w="0"><i></i>Daedalus 5.0 Beta 2</div>
+<h1 class="big" data-w="0"><span class="lead">Try the</span> <span class="gold">Beta.</span></h1>
+<p class="sub" data-w="3">Alt+Enter, Ctrl+W and Search Everywhere, in every IDE.</p>
+<div class="cta-url" data-w="-4" data-ring="-2">mrwizardtb.github.io/download</div><div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+</div>
+<script src="/home/daedalus/.claude/skills/html-explainer-video/scripts/explainer.js"></script><script>window.SPEC=[["hook", "Three keys to know in five point oh."], ["alt", "Alt Enter shows intention actions for the code under the caret."], ["ctrlw", "Ctrl W extends the selection. Ctrl Shift W shrinks it. Close Tab moves to Ctrl F4."], ["search", "Press Shift twice: Search Everywhere opens with your open files and the most used actions."], ["end", "All three are in the 5.0 Beta. M R wizard T B dot github dot io slash download."]];</script><script src="voice/v4-editor-keys/timing.js"></script><script src="films2.js"></script></body></html>

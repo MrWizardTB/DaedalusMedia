@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" data-look="daedalus">
+<head><meta charset="utf-8"><title>Daedalus 5.0 Beta 2 images</title>
+<link rel="stylesheet" href="daedalus.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#000}
+.card{width:1920px;height:1080px;position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden;background:var(--x-ground);background-image:var(--x-ground-image);color:var(--x-ink);font-family:var(--x-body-font);padding:96px 110px;margin-bottom:20px}
+.card.sq{width:1080px;height:1080px;padding:84px;justify-content:center}
+.brand{position:absolute;left:110px;bottom:64px;display:flex;align-items:center;gap:14px;color:var(--x-dim);font:600 26px var(--x-label-font)}
+.sq .brand{left:84px;bottom:56px}
+.brand img{height:40px}
+.tag{display:inline-flex;gap:10px;align-items:center;font:600 24px var(--x-label-font);color:var(--x-accent);letter-spacing:.06em;text-transform:uppercase;margin-bottom:26px}
+.tag i{width:10px;height:10px;border-radius:50%;background:var(--x-accent)}
+h1,h2{font-family:var(--x-head-font);font-weight:var(--x-head-weight);letter-spacing:var(--x-head-track);line-height:1.02;margin:0}
+h1{font-size:112px}h2{font-size:82px}
+.lead{color:var(--x-dim)}
+p.sub{font-size:34px;line-height:1.35;color:var(--x-dim);max-width:780px;margin:28px 0 0}
+.shot{position:absolute;border-radius:var(--x-radius);overflow:hidden;box-shadow:var(--x-shadow);border:1px solid var(--x-line);background:var(--x-panel)}
+.shot img{display:block;width:100%;height:auto}
+.win{background:var(--x-panel);border:1px solid var(--x-line);border-radius:var(--x-radius);box-shadow:var(--x-shadow);overflow:hidden}
+.bar{height:52px;background:var(--x-bar);display:flex;align-items:center;gap:10px;padding:0 20px;color:var(--x-dim);font:500 21px var(--x-mono-font);border-bottom:1px solid var(--x-line)}
+.bar i{width:13px;height:13px;border-radius:50%;background:var(--x-light-1)}
+.bar span{margin-left:14px}
+.mono{font-family:var(--x-mono-font)}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:10px 20px;border-radius:999px;background:var(--x-panel-2);font:600 24px var(--x-label-font)}
+.gold{color:var(--x-accent)}
+kbd{font:600 .8em var(--x-mono-font);background:var(--x-panel-2);border:1px solid var(--x-line);border-bottom-width:3px;border-radius:10px;padding:.08em .42em;color:var(--x-ink)}
+code .k{color:#c792ea}code .t{color:#82aaff}code .s{color:#c3e88d}code .f{color:#ffcb6b}code .c{color:#5d6f85}
+</style></head>
+<body>
+
+<!-- 1 cover -->
+<section class="card" id="img01-cover">
+  <div class="tag"><i></i>5.0 Beta 2 · out now</div>
+  <h1><span class="lead">An IDE for</span><br>every family<br>of languages.</h1>
+  <p class="sub">13 free, open-source IDEs for Windows, macOS and Linux. No AI, no tracking.</p>
+  <div class="shot" style="left:860px;top:50%;transform:translateY(-50%);width:960px"><img src="../pictures/app-rust.png"></div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div>
+</section>
+
+<!-- 2 editions -->
+<section class="card" id="img02-editions">
+  <div class="tag"><i></i>Pick the IDE for your languages</div>
+  <h2>13 editions. <span class="lead">One window, the keys you already know.</span></h2>
+  <div id="eds" style="display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:64px"></div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div>
+</section>
+
+<!-- 3 academy -->
+<section class="card" id="img03-academy">
+  <div class="tag"><i></i>New in 5.0 Beta 2</div>
+  <h2>Daedalus<br>Academy.</h2>
+  <p class="sub" style="max-width:560px">Tutorials for Python, Rust, HTML, CSS and JavaScript. Run every example with <b class="gold">Try it</b>, then take a short quiz.</p>
+  <div class="shot" style="left:760px;top:50%;transform:translateY(-50%);width:1240px"><img src="../pictures/app-academy.png"></div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div>
+</section>
+
+<!-- 4 local history -->
+<section class="card" id="img04-history">
+  <div class="tag"><i></i>New in every IDE</div>
+  <h2>Local History.</h2>
+  <p class="sub" style="max-width:640px">A copy of every file each time it is saved. Compare with an earlier version or go back to it, even without Git.</p>
+  <div class="win" style="position:absolute;left:880px;top:50%;transform:translateY(-50%);width:930px">
+    <div class="bar"><i></i><i></i><i></i><span>Local History · notes.md</span></div>
+    <div style="display:grid;grid-template-columns:330px 1fr">
+      <div style="border-right:1px solid var(--x-line);padding:14px 0;font-size:23px">
+        <div style="padding:16px 24px;background:var(--x-panel-2);border-left:4px solid var(--x-accent)"><b>Saved</b><div class="mono" style="color:var(--x-dim);font-size:19px;margin-top:6px">today 16:42</div></div>
+        <div style="padding:16px 24px"><b>Saved</b><div class="mono" style="color:var(--x-dim);font-size:19px;margin-top:6px">today 16:31</div></div>
+        <div style="padding:16px 24px"><b>Before save (on disk)</b><div class="mono" style="color:var(--x-dim);font-size:19px;margin-top:6px">today 15:58</div></div>
+        <div style="padding:16px 24px"><b>Saved</b><div class="mono" style="color:var(--x-dim);font-size:19px;margin-top:6px">yesterday 18:20</div></div>
+      </div>
+      <div style="padding:22px 26px">
+        <div class="mono" style="color:var(--x-dim);font-size:20px;margin-bottom:16px">notes.md: version ↔ current</div>
+        <pre class="mono" style="margin:0;font-size:22px;line-height:1.75"><span>## Plan for the week</span>
+<span style="background:rgba(255,120,120,.16);display:block">- Finish the parser</span><span style="background:rgba(127,211,168,.18);display:block">- Finish the parser and its tests</span><span>- Write the release notes</span>
+<span style="background:rgba(127,211,168,.18);display:block">- Try the 5.0 Beta</span></pre>
+        <div style="margin-top:30px"><span class="chip" style="background:var(--x-accent);color:var(--x-accent-ink)">Revert this change</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div>
+</section>
+
+<!-- 5 alt+enter -->
+<section class="card" id="img05-intentions">
+  <div class="tag"><i></i>New in every IDE</div>
+  <h2><kbd>Alt</kbd>+<kbd>Enter</kbd></h2>
+  <p class="sub" style="max-width:600px">Intention actions for the code under the caret.</p>
+  <div class="win" style="position:absolute;left:820px;top:50%;transform:translateY(-50%);width:990px">
+    <div class="bar"><i></i><i></i><i></i><span>main.rs</span></div>
+    <pre class="mono" style="margin:0;padding:28px 30px 240px;font-size:25px;line-height:1.7"><code><span class="k">struct</span> <span class="t">Point</span> { x: <span class="t">f64</span>, y: <span class="t">f64</span> }
+
+<span class="k">fn</span> <span class="f">main</span>() {
+    <span class="k">let</span> text = std::fs::<span class="f">read_to_string</span>(<span class="s">"p.txt"</span>).<span style="outline:1.5px solid var(--x-ring);outline-offset:4px;border-radius:3px">unwrap()</span>;
+}</code></pre>
+    <div style="position:absolute;left:330px;top:300px;width:600px;background:var(--x-panel-2);border:1px solid var(--x-line);border-radius:12px;box-shadow:0 30px 60px -20px #000;padding:8px;font-size:23px">
+      <div style="padding:12px 16px;border-radius:8px;background:rgba(232,176,75,.18)">💡 Replace .unwrap() with .expect("…")</div>
+      <div style="padding:12px 16px">💡 Add #[derive(Debug)]</div>
+      <div style="padding:12px 16px">💡 Remove redundant parentheses</div>
+    </div>
+  </div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div>
+</section>
+
+<!-- 6 release channels -->
+<section class="card" id="img06-channels">
+  <div class="tag"><i></i>New: release channels</div>
+  <h2>Stable, Beta<br>or Alpha. <span class="lead">You pick.</span></h2>
+  <p class="sub" style="max-width:620px">Settings › Tools › Updates › Release channel. The download page has the same three.</p>
+  <div class="win" style="position:absolute;left:960px;top:50%;transform:translateY(-50%);width:850px">
+    <div class="bar"><i></i><i></i><i></i><span>Settings › Tools › Updates</span></div>
+    <div style="padding:30px 34px;font-size:26px">
+      <div style="color:var(--x-dim);margin-bottom:18px">Release channel</div>
+      <div style="display:grid;gap:14px">
+        <div style="padding:18px 22px;border:1px solid var(--x-line);border-radius:12px">○ Stable: tested releases</div>
+        <div style="padding:18px 22px;border:1.5px solid var(--x-accent);border-radius:12px;background:rgba(232,176,75,.1)"><b class="gold">●</b> Beta: the next version, nearly finished</div>
+        <div style="padding:18px 22px;border:1px solid var(--x-line);border-radius:12px">○ Alpha: the newest builds, for testing</div>
+      </div>
+    </div>
+  </div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div>
+</section>
+
+<!-- 7 promises -->
+<section class="card" id="img07-promises">
+  <div class="tag"><i></i>In every app</div>
+  <h2>What you can count on.</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:64px">
+    <div class="win" style="padding:40px"><h3 style="font:700 44px var(--x-head-font);margin:0 0 14px">Works offline</h3><p style="font-size:28px;line-height:1.4;color:var(--x-dim);margin:0">Completion and checks come from language servers on your own computer.</p></div>
+    <div class="win" style="padding:40px"><h3 style="font:700 44px var(--x-head-font);margin:0 0 14px" class="gold">No AI, no tracking</h3><p style="font-size:28px;line-height:1.4;color:var(--x-dim);margin:0">No assistant, no telemetry, no account.</p></div>
+    <div class="win" style="padding:40px"><h3 style="font:700 44px var(--x-head-font);margin:0 0 14px">Runs code when you say so</h3><p style="font-size:28px;line-height:1.4;color:var(--x-dim);margin:0">Opening a project never runs anything from it.</p></div>
+    <div class="win" style="padding:40px"><h3 style="font:700 44px var(--x-head-font);margin:0 0 14px">Open source</h3><p style="font-size:28px;line-height:1.4;color:var(--x-dim);margin:0">MIT or Apache-2.0, at your choice. Build any app from source.</p></div>
+  </div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div>
+</section>
+
+<!-- 8 pad -->
+<section class="card" id="img08-pad">
+  <div class="tag"><i></i>Daedalus Pad</div>
+  <h2>For the times<br>an IDE is<br><span class="gold">too much.</span></h2>
+  <p class="sub" style="max-width:600px">A fast, light text editor.</p>
+  <div class="shot" style="left:820px;top:50%;transform:translateY(-50%);width:1000px"><img src="../pictures/app-pad.png"></div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div>
+</section>
+
+<!-- 9 every ide -->
+<section class="card" id="img09-features">
+  <div class="tag"><i></i>In every IDE</div>
+  <h2>Everything you need<br><span class="lead">in one window.</span></h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px 40px;margin-top:58px;width:800px;font-size:34px">
+    <div><b>Run, with input</b></div><div><b>Debugger</b></div>
+    <div><b>Version control</b></div><div><b>Search everywhere</b></div>
+    <div><b>Terminal</b></div><div><b>Language servers</b></div>
+  </div>
+  <div class="shot" style="left:880px;top:50%;transform:translateY(-50%);width:960px"><img src="../pictures/app-python.png"></div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div>
+</section>
+
+<!-- 10 square CTA -->
+<section class="card sq" id="img10-try-beta">
+  <div class="tag"><i></i>Daedalus 5.0 Beta 2</div>
+  <h1 style="font-size:118px">Try the<br><span class="gold">Beta.</span></h1>
+  <p class="sub" style="font-size:36px">Academy, Local History, Alt+Enter and release channels. Free for Windows, macOS and Linux.</p>
+  <div class="mono" style="margin-top:56px;font-size:38px;padding:22px 30px;border:1.5px solid var(--x-accent);border-radius:16px;display:inline-block">mrwizardtb.github.io/download</div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div>
+</section>
+
+<script>
+const eds=[['Web','html'],['Java','java'],['C#','csharp'],['C/C++ & Assembly','cpp'],['Rust','rust'],['Python','python'],['Scripting','lua'],['Go','go'],['Mobile & Apple','swift'],['DevOps & Data','docker'],['PHP','php'],['Data','sql'],['Lite','MARK']];
+document.getElementById('eds').innerHTML=eds.map(([n,i])=>`<div class="win" style="display:flex;align-items:center;gap:22px;padding:34px 30px;font:700 33px var(--x-head-font)"><img src="${i==='MARK'?'../pictures/mark.svg':'../pictures/icons/'+i+'.svg'}" style="width:60px;height:60px">${n}</div>`).join('');
+</script>
+</body></html>

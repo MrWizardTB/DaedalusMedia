@@ -1,0 +1,90 @@
+<!doctype html><html lang="en" data-look="daedalus"><head><meta charset="utf-8"><title>Daedalus 5.0 Beta 2: what is new</title>
+<link rel="stylesheet" href="/home/daedalus/.claude/skills/html-explainer-video/scripts/explainer.css"><link rel="stylesheet" href="daedalus.css"><style>
+*{box-sizing:border-box}
+.card{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;overflow:hidden;background:var(--x-ground);background-image:var(--x-ground-image);color:var(--x-ink);font-family:var(--x-body-font);padding:96px 110px;}
+.card.sq{width:1080px;height:1080px;padding:84px;justify-content:center}
+.brand{position:absolute;left:110px;bottom:64px;display:flex;align-items:center;gap:14px;color:var(--x-dim);font:600 26px var(--x-label-font)}
+.sq .brand{left:84px;bottom:56px}
+.brand img{height:40px}
+.tag{display:inline-flex;gap:10px;align-items:center;font:600 24px var(--x-label-font);color:var(--x-accent);letter-spacing:.06em;text-transform:uppercase;margin-bottom:26px}
+.tag i{width:10px;height:10px;border-radius:50%;background:var(--x-accent)}
+h1,h2{font-family:var(--x-head-font);font-weight:var(--x-head-weight);letter-spacing:var(--x-head-track);line-height:1.02;margin:0}
+h1{font-size:112px}h2{font-size:82px}
+.lead{color:var(--x-dim)}
+p.sub{font-size:34px;line-height:1.35;color:var(--x-dim);max-width:780px;margin:28px 0 0}
+.shot{position:absolute;border-radius:var(--x-radius);overflow:hidden;box-shadow:var(--x-shadow);border:1px solid var(--x-line);background:var(--x-panel)}
+.shot img{display:block;width:100%;height:auto}
+.win{background:var(--x-panel);border:1px solid var(--x-line);border-radius:var(--x-radius);box-shadow:var(--x-shadow);overflow:hidden}
+.bar{height:52px;background:var(--x-bar);display:flex;align-items:center;gap:10px;padding:0 20px;color:var(--x-dim);font:500 21px var(--x-mono-font);border-bottom:1px solid var(--x-line)}
+.bar i{width:13px;height:13px;border-radius:50%;background:var(--x-light-1)}
+.bar span{margin-left:14px}
+.mono{font-family:var(--x-mono-font)}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:10px 20px;border-radius:999px;background:var(--x-panel-2);font:600 24px var(--x-label-font)}
+.gold{color:var(--x-accent)}
+kbd{font:600 .8em var(--x-mono-font);background:var(--x-panel-2);border:1px solid var(--x-line);border-bottom-width:3px;border-radius:10px;padding:.08em .42em;color:var(--x-ink)}
+code .k{color:#c792ea}code .t{color:#82aaff}code .s{color:#c3e88d}code .f{color:#ffcb6b}code .c{color:#5d6f85}
+
+.card{background:transparent}
+.cta-url{margin-top:50px;font:500 46px var(--x-mono-font);padding:24px 34px;border:1.5px solid var(--x-accent);border-radius:16px;display:inline-block;align-self:flex-start}
+.big{font-size:150px}
+.step{display:flex;gap:22px;align-items:baseline;font-size:40px;margin-top:22px}
+.step b.n{font:700 34px var(--x-mono-font);color:var(--x-accent)}
+</style></head>
+<body><div id="stage"><section class="x-scene" id="cover"><div class="x-ground"></div><div class="card"><div class="tag"><i></i>5.0 Beta 2 · out now</div>
+<h1><span class="lead">An IDE for</span><br>every family<br>of languages.</h1><p class="sub" data-w="7">13 free, open-source IDEs. No AI, no tracking.</p><div class="shot drift" data-w="0" style="left:920px;top:50%;transform:translateY(-50%);width:960px"><img src="../pictures/app-rust.png"></div><div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+<section class="x-scene" id="academy"><div class="x-ground"></div><div class="card"><div class="tag" data-w="0"><i></i>New edition</div><h2 data-w="1">Daedalus<br>Academy.</h2>
+<p class="sub" style="max-width:560px" data-w="3">Tutorials for Python, Rust, HTML, CSS and JavaScript. Run every example with <b class="gold" data-ring="7">Try it</b>, then take a short quiz.</p><div class="shot drift" data-w="1" style="left:740px;top:50%;transform:translateY(-50%);width:1240px"><img src="../pictures/app-academy.png"></div><div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+<section class="x-scene" id="history"><div class="x-ground"></div><div class="card"><div class="tag" data-w="0"><i></i>New in every IDE</div><h2 data-w="0">Local History.</h2>
+<p class="sub" style="max-width:640px" data-w="2">A copy of every file each time it is saved. Compare with an earlier version or go back to it, even without Git.</p><div class="win" data-w="1" style="position:absolute;left:880px;top:50%;transform:translateY(-50%);width:930px">
+    <div class="bar"><i></i><i></i><i></i><span>Local History · notes.md</span></div>
+    <div style="display:grid;grid-template-columns:330px 1fr">
+      <div style="border-right:1px solid var(--x-line);padding:14px 0;font-size:23px">
+        <div style="padding:16px 24px;background:var(--x-panel-2);border-left:4px solid var(--x-accent)"><b>Saved</b><div class="mono" style="color:var(--x-dim);font-size:19px;margin-top:6px">today 16:42</div></div>
+        <div style="padding:16px 24px"><b>Saved</b><div class="mono" style="color:var(--x-dim);font-size:19px;margin-top:6px">today 16:31</div></div>
+        <div style="padding:16px 24px"><b>Before save (on disk)</b><div class="mono" style="color:var(--x-dim);font-size:19px;margin-top:6px">today 15:58</div></div>
+        <div style="padding:16px 24px"><b>Saved</b><div class="mono" style="color:var(--x-dim);font-size:19px;margin-top:6px">yesterday 18:20</div></div>
+      </div>
+      <div style="padding:22px 26px">
+        <div class="mono" style="color:var(--x-dim);font-size:20px;margin-bottom:16px">notes.md: version ↔ current</div>
+        <pre class="mono" style="margin:0;font-size:22px;line-height:1.75"><span>## Plan for the week</span>
+<span style="background:rgba(255,120,120,.16);display:block">- Finish the parser</span><span style="background:rgba(127,211,168,.18);display:block">- Finish the parser and its tests</span><span>- Write the release notes</span>
+<span style="background:rgba(127,211,168,.18);display:block">- Try the 5.0 Beta</span></pre>
+        <div style="margin-top:30px"><span class="chip" data-w="-3" data-ring="-2" style="background:var(--x-accent);color:var(--x-accent-ink)">Revert this change</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+<section class="x-scene" id="alt"><div class="x-ground"></div><div class="card"><div class="tag" data-w="0"><i></i>New in every IDE</div><h2 data-w="1"><kbd>Alt</kbd>+<kbd>Enter</kbd></h2>
+<p class="sub" style="max-width:600px" data-w="4">Intention actions for the code under the caret.</p><div class="win" data-w="0" style="position:absolute;left:820px;top:50%;transform:translateY(-50%);width:990px">
+    <div class="bar"><i></i><i></i><i></i><span>main.rs</span></div>
+    <pre class="mono" style="margin:0;padding:28px 30px 240px;font-size:25px;line-height:1.7"><code><span class="k">struct</span> <span class="t">Point</span> { x: <span class="t">f64</span>, y: <span class="t">f64</span> }
+
+<span class="k">fn</span> <span class="f">main</span>() {
+    <span class="k">let</span> text = std::fs::<span class="f">read_to_string</span>(<span class="s">"p.txt"</span>).<span style="outline:1.5px solid var(--x-ring);outline-offset:4px;border-radius:3px">unwrap()</span>;
+}</code></pre>
+    <div data-w="4" style="position:absolute;left:330px;top:300px;width:600px;background:var(--x-panel-2);border:1px solid var(--x-line);border-radius:12px;box-shadow:0 30px 60px -20px #000;padding:8px;font-size:23px">
+      <div data-w="4" style="padding:12px 16px;border-radius:8px;background:rgba(232,176,75,.18)">💡 Replace .unwrap() with .expect("…")</div>
+      <div data-w="5" style="padding:12px 16px">💡 Add #[derive(Debug)]</div>
+      <div data-w="6" style="padding:12px 16px">💡 Remove redundant parentheses</div>
+    </div>
+  </div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+<section class="x-scene" id="channels"><div class="x-ground"></div><div class="card"><div class="tag" data-w="0"><i></i>New: release channels</div><h2 data-w="2">Stable, Beta<br>or Alpha. <span class="lead" data-w="5">You pick.</span></h2>
+<p class="sub" style="max-width:620px" data-w="5">Settings › Tools › Updates › Release channel.</p><div class="win" data-w="2" style="position:absolute;left:960px;top:50%;transform:translateY(-50%);width:850px">
+    <div class="bar"><i></i><i></i><i></i><span>Settings › Tools › Updates</span></div>
+    <div style="padding:30px 34px;font-size:26px">
+      <div style="color:var(--x-dim);margin-bottom:18px">Release channel</div>
+      <div style="display:grid;gap:14px">
+        <div style="padding:18px 22px;border:1px solid var(--x-line);border-radius:12px">○ Stable: tested releases</div>
+        <div style="padding:18px 22px;border:1.5px solid var(--x-accent);border-radius:12px;background:rgba(232,176,75,.1)"><b class="gold">●</b> Beta: the next version, nearly finished</div>
+        <div style="padding:18px 22px;border:1px solid var(--x-line);border-radius:12px">○ Alpha: the newest builds, for testing</div>
+      </div>
+    </div>
+  </div>
+  <div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+<section class="x-scene" id="end"><div class="x-ground"></div><div class="card"><div class="tag" data-w="0"><i></i>Daedalus 5.0 Beta 2</div>
+<h1 class="big" data-w="0"><span class="lead">Try the</span> <span class="gold">Beta.</span></h1>
+<p class="sub" data-w="3">Free for Windows, macOS and Linux. Stable stays 4.3.1.</p>
+<div class="cta-url" data-w="-4" data-ring="-2">mrwizardtb.github.io/download</div><div class="brand"><img src="../pictures/wordmark-light.svg"></div></div></section>
+</div>
+<script src="/home/daedalus/.claude/skills/html-explainer-video/scripts/explainer.js"></script><script>window.SPEC=[["cover", "An IDE for every family of languages. Daedalus five point oh, Beta two."], ["academy", "New: Daedalus Academy. Tutorials you run with Try it, then a short quiz."], ["history", "Local History keeps a copy of every file each time it is saved. Go back, even without Git."], ["alt", "Press Alt Enter for intention actions on the code under the caret."], ["channels", "Release channels. Stable, Beta or Alpha: you pick."], ["end", "Try the Beta, free for Windows, mac O S and Linux. M R wizard T B dot github dot io slash download."]];</script><script src="films.js"></script></body></html>

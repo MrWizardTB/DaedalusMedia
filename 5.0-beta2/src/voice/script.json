@@ -1,0 +1,39 @@
+{
+ "v1-beta2-overview": [
+  ["cover",    "Daedalus five point oh, Beta two. An IDE for every family of languages."],
+  ["academy",  "New: Daedalus Academy. A library of tutorials for Python, Rust, H T M L, C S S and JavaScript. Run every example with Try it, then take a short quiz."],
+  ["history",  "Local History keeps a copy of every file each time it is saved, so you can go back, even without Git."],
+  ["alt",      "Press Alt Enter for intention actions on the code under the caret."],
+  ["channels", "And release channels: choose Stable, Beta or Alpha in Settings."],
+  ["end",      "Try the Beta. It's free, for Windows, mac O S and Linux."]
+ ],
+ "v2-academy": [
+  ["hook",     "Learn to program, one chapter at a time."],
+  ["library",  "Daedalus Academy is a library of tutorials: Python, Rust, H T M L, C S S and JavaScript."],
+  ["steps",    "Read the chapter. Open an example and press Try it to see what it prints. Then take the short quiz."],
+  ["continue", "Your place is kept: Continue takes you back to the chapter you were reading."],
+  ["calm",     "It's made for learning, with no Git, debugger or terminal to get in the way."],
+  ["end",      "Daedalus Academy is in the five point oh Beta."]
+ ],
+ "v3-local-history": [
+  ["hook",     "Saved over something you needed?"],
+  ["list",     "Local History keeps a copy of every file, each time it is saved."],
+  ["compare",  "Compare any version with the current text, and revert the change with one click."],
+  ["nogit",    "No Git needed. It works on any saved file."],
+  ["end",      "Local History is in every Daedalus IDE, in the five point oh Beta."]
+ ],
+ "v4-editor-keys": [
+  ["hook",     "Three keys to know in Daedalus five point oh."],
+  ["alt",      "Alt Enter shows intention actions for the code under the caret."],
+  ["ctrlw",    "Control W extends the selection, and Control Shift W shrinks it. Close Tab moves to Control F4."],
+  ["search",   "And press Shift twice: Search Everywhere opens with your open files and the most used actions."],
+  ["end",      "All three are in the five point oh Beta."]
+ ],
+ "v5-editions": [
+  ["hook",     "Pick the IDE for your languages."],
+  ["grid",     "Thirteen editions: Web, Java, C sharp, C plus plus, Rust, Python, Scripting, Go, Mobile, DevOps, P H P, Data, and Lite with every language in one."],
+  ["promise",  "Every one works offline, with no A I and no tracking. And every one is open source."],
+  ["pad",      "And Daedalus Pad, for the times an IDE is too much."],
+  ["end",      "Free, for Windows, mac O S and Linux."]
+ ]
+}

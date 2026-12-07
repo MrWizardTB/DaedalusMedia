@@ -1,0 +1,13 @@
+# downloaded builds, voice models, throwaway homes and temporary renders
+*/tools/apps/
+*/tools/voices/
+*/tools/piper-venv/
+*/tools/home/
+*/tools/tmp/
+*/captures/*.log
+*/src/voice/*/*.wav
+!*/src/voice/*/voice.wav
+__pycache__/
+*/tools/projects/**/target/
+*/tools/projects/**/__pycache__/
+*/tools/projects/**/Cargo.lock

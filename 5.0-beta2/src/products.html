@@ -1,0 +1,151 @@
+<!doctype html><html lang="en" data-look="daedalus"><head><meta charset="utf-8"><title>Daedalus product images</title>
+<link rel="stylesheet" href="daedalus.css"><style>
+*{box-sizing:border-box}body{margin:0;background:#000}
+.card{width:1920px;height:1080px;position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden;background:var(--x-ground);background-image:var(--x-ground-image);color:var(--x-ink);font-family:var(--x-body-font);padding:96px 110px;margin-bottom:20px}
+.card.sq{width:1080px;height:1080px;padding:84px;justify-content:center}
+.brand{position:absolute;left:110px;bottom:64px;display:flex;align-items:center;gap:14px;color:var(--x-dim);font:600 26px var(--x-label-font)}
+.sq .brand{left:84px;bottom:56px}
+.brand img{height:40px}
+.tag{display:inline-flex;gap:10px;align-items:center;font:600 24px var(--x-label-font);color:var(--x-accent);letter-spacing:.06em;text-transform:uppercase;margin-bottom:26px}
+.tag i{width:10px;height:10px;border-radius:50%;background:var(--x-accent)}
+h1,h2{font-family:var(--x-head-font);font-weight:var(--x-head-weight);letter-spacing:var(--x-head-track);line-height:1.02;margin:0}
+h1{font-size:112px}h2{font-size:82px}
+.lead{color:var(--x-dim)}
+p.sub{font-size:34px;line-height:1.35;color:var(--x-dim);max-width:780px;margin:28px 0 0}
+.shot{position:absolute;border-radius:var(--x-radius);overflow:hidden;box-shadow:var(--x-shadow);border:1px solid var(--x-line);background:var(--x-panel)}
+.shot img{display:block;width:100%;height:auto}
+.win{background:var(--x-panel);border:1px solid var(--x-line);border-radius:var(--x-radius);box-shadow:var(--x-shadow);overflow:hidden}
+.bar{height:52px;background:var(--x-bar);display:flex;align-items:center;gap:10px;padding:0 20px;color:var(--x-dim);font:500 21px var(--x-mono-font);border-bottom:1px solid var(--x-line)}
+.bar i{width:13px;height:13px;border-radius:50%;background:var(--x-light-1)}
+.bar span{margin-left:14px}
+.mono{font-family:var(--x-mono-font)}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:10px 20px;border-radius:999px;background:var(--x-panel-2);font:600 24px var(--x-label-font)}
+.gold{color:var(--x-accent)}
+kbd{font:600 .8em var(--x-mono-font);background:var(--x-panel-2);border:1px solid var(--x-line);border-bottom-width:3px;border-radius:10px;padding:.08em .42em;color:var(--x-ink)}
+code .k{color:#c792ea}code .t{color:#82aaff}code .s{color:#c3e88d}code .f{color:#ffcb6b}code .c{color:#5d6f85}
+
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;max-width:700px}
+.chips .chip{font-size:22px;padding:8px 16px}
+.ed{position:absolute;left:880px;top:50%;transform:translateY(-50%);width:960px;border-color:color-mix(in srgb,var(--acc) 35%,var(--x-line))}
+.ed .bar{gap:12px;color:var(--x-ink);font-family:var(--x-body-font);font-weight:600}
+.ed .body{display:flex;min-height:640px}
+.tree{width:190px;border-right:1px solid var(--x-line);padding:14px 0;font-size:20px;background:#121c28}
+.tree .proj{padding:6px 18px 12px;color:var(--x-dim);font-size:18px}
+.tree .file{padding:7px 18px 7px 28px;color:var(--x-dim)}
+.tree .file.on{background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--x-ink);border-left:3px solid var(--acc)}
+.main{flex:1;display:flex;flex-direction:column;min-width:0}
+.tabs{display:flex;background:#121c28;border-bottom:1px solid var(--x-line)}
+.tab{padding:12px 22px;font:500 19px var(--x-mono-font);color:var(--x-dim)}
+.tab.on{color:var(--x-ink);box-shadow:inset 0 -3px var(--acc);background:var(--x-panel)}
+.code{display:flex;flex:1;padding:18px 0}
+.gut{width:56px;text-align:right;padding-right:16px;color:#4a5b70;font-size:19px;line-height:1.62}
+.code pre{margin:0;font-size:19.5px;line-height:1.62;white-space:pre}
+.run{border-top:1px solid var(--x-line);background:#0b121c}
+.rt{padding:10px 18px;font-size:18px;color:var(--x-dim);display:flex;gap:12px}
+.run pre{margin:0;padding:4px 18px 16px;font-size:18px;line-height:1.55}
+.stripe{width:46px;border-left:1px solid var(--x-line);background:#121c28;padding-top:12px}
+.tool{writing-mode:vertical-rl;padding:16px 12px;font-size:17px;color:var(--x-ink);border-left:2px solid var(--acc)}
+.card h1{line-height:.98}
+</style></head><body><section class="card" id="ide-web" style="--acc:#5B7BFF">
+<div class="tag" style="color:#5B7BFF"><i style="background:#5B7BFF"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#5B7BFF">Web</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">HTML, CSS, SCSS, JavaScript, TypeScript, Vue and Svelte.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/html.svg style=width:30px>HTML</span><span class="chip"><img src=../pictures/icons/css.svg style=width:30px>CSS</span><span class="chip"><img src=../pictures/icons/css.svg style=width:30px>SCSS</span><span class="chip">Less</span><span class="chip"><img src=../pictures/icons/javascript.svg style=width:30px>JavaScript</span><span class="chip"><img src=../pictures/icons/typescript.svg style=width:30px>TypeScript</span><span class="chip">Vue</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-web.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-java" style="--acc:#E08A55">
+<div class="tag" style="color:#E08A55"><i style="background:#E08A55"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#E08A55">Java</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">Java, Kotlin and Groovy, with Gradle and Maven windows.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/java.svg style=width:30px>Java</span><span class="chip"><img src=../pictures/icons/kotlin.svg style=width:30px>Kotlin</span><span class="chip"><img src=../pictures/icons/groovy.svg style=width:30px>Groovy</span><span class="chip">XML</span><span class="chip"><img src=../pictures/icons/markdown.svg style=width:30px>Markdown</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-java.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-cs" style="--acc:#A67BD8">
+<div class="tag" style="color:#A67BD8"><i style="background:#A67BD8"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#A67BD8">C#</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">C# and F# on .NET, ready for game engines and apps.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/csharp.svg style=width:30px>C#</span><span class="chip"><img src=../pictures/icons/fsharp.svg style=width:30px>F#</span><span class="chip">XML</span><span class="chip"><img src=../pictures/icons/json.svg style=width:30px>JSON</span><span class="chip"><img src=../pictures/icons/markdown.svg style=width:30px>Markdown</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-cs.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-cpp" style="--acc:#9FB0C4">
+<div class="tag" style="color:#9FB0C4"><i style="background:#9FB0C4"></i>Daedalus</div>
+<h1 style="font-size:104px">Daedalus<br><span style="color:#9FB0C4">C/C++ &amp; Assembly</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">C, modern C++, CMake, and Assembly you can run with one key.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/cpp.svg style=width:30px>C++</span><span class="chip"><img src=../pictures/icons/c.svg style=width:30px>C</span><span class="chip"><img src=../pictures/icons/shell.svg style=width:30px>Shell Script</span><span class="chip"><img src=../pictures/icons/markdown.svg style=width:30px>Markdown</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-cpp.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-rust" style="--acc:#D4B483">
+<div class="tag" style="color:#D4B483"><i style="background:#D4B483"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#D4B483">Rust</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">Rust with a Cargo window, Clippy and rustfmt.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/rust.svg style=width:30px>Rust</span><span class="chip"><img src=../pictures/icons/toml.svg style=width:30px>TOML</span><span class="chip"><img src=../pictures/icons/markdown.svg style=width:30px>Markdown</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-rust.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-python" style="--acc:#F5D76E">
+<div class="tag" style="color:#F5D76E"><i style="background:#F5D76E"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#F5D76E">Python</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">Python with uv, Ruff, mypy and pytest.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/python.svg style=width:30px>Python</span><span class="chip"><img src=../pictures/icons/toml.svg style=width:30px>TOML</span><span class="chip"><img src=../pictures/icons/markdown.svg style=width:30px>Markdown</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-python.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-scripting" style="--acc:#E05A55">
+<div class="tag" style="color:#E05A55"><i style="background:#E05A55"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#E05A55">Scripting</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">Ruby, Lua and Luau, from game mods to command-line tools.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/ruby.svg style=width:30px>Ruby</span><span class="chip"><img src=../pictures/icons/lua.svg style=width:30px>Lua</span><span class="chip"><img src=../pictures/icons/luau.svg style=width:30px>Luau</span><span class="chip">Fennel</span><span class="chip"><img src=../pictures/icons/yaml.svg style=width:30px>YAML</span><span class="chip"><img src=../pictures/icons/markdown.svg style=width:30px>Markdown</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-scripting.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-go" style="--acc:#6FB3A0">
+<div class="tag" style="color:#6FB3A0"><i style="background:#6FB3A0"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#6FB3A0">Go</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">Go modules with gofmt, go vet and go test.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/go.svg style=width:30px>Go</span><span class="chip"><img src=../pictures/icons/markdown.svg style=width:30px>Markdown</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-go.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-mobile" style="--acc:#F6B999">
+<div class="tag" style="color:#F6B999"><i style="background:#F6B999"></i>Daedalus</div>
+<h1 style="font-size:104px">Daedalus<br><span style="color:#F6B999">Mobile &amp; Apple</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">Swift, Dart and Flutter for phones and Apple devices.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/swift.svg style=width:30px>Swift</span><span class="chip"><img src=../pictures/icons/dart.svg style=width:30px>Dart</span><span class="chip"><img src=../pictures/icons/markdown.svg style=width:30px>Markdown</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-mobile.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-devops" style="--acc:#9B6BDB">
+<div class="tag" style="color:#9B6BDB"><i style="background:#9B6BDB"></i>Daedalus</div>
+<h1 style="font-size:104px">Daedalus<br><span style="color:#9B6BDB">DevOps &amp; Data</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">Shell, Docker, YAML, Terraform and SQL, with a database browser.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/shell.svg style=width:30px>Shell Script</span><span class="chip"><img src=../pictures/icons/docker.svg style=width:30px>Dockerfile</span><span class="chip"><img src=../pictures/icons/yaml.svg style=width:30px>YAML</span><span class="chip"><img src=../pictures/icons/terraform.svg style=width:30px>Terraform</span><span class="chip"><img src=../pictures/icons/json.svg style=width:30px>JSON</span><span class="chip"><img src=../pictures/icons/toml.svg style=width:30px>TOML</span><span class="chip"><img src=../pictures/icons/sql.svg style=width:30px>SQL</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-devops.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-php" style="--acc:#B994C8">
+<div class="tag" style="color:#B994C8"><i style="background:#B994C8"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#B994C8">PHP</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">PHP 8 sites and APIs, with MySQL and SQLite in the same window.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/php.svg style=width:30px>PHP</span><span class="chip"><img src=../pictures/icons/sql.svg style=width:30px>SQL</span><span class="chip"><img src=../pictures/icons/html.svg style=width:30px>HTML</span><span class="chip"><img src=../pictures/icons/css.svg style=width:30px>CSS</span><span class="chip"><img src=../pictures/icons/css.svg style=width:30px>SCSS</span><span class="chip">Less</span><span class="chip"><img src=../pictures/icons/javascript.svg style=width:30px>JavaScript</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-php.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-data" style="--acc:#4DB6E8">
+<div class="tag" style="color:#4DB6E8"><i style="background:#4DB6E8"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#4DB6E8">Data</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">SQL with SQLite and MySQL, plus JSON, YAML, TOML and XML, with a database window.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/sql.svg style=width:30px>SQL</span><span class="chip"><img src=../pictures/icons/json.svg style=width:30px>JSON</span><span class="chip"><img src=../pictures/icons/yaml.svg style=width:30px>YAML</span><span class="chip"><img src=../pictures/icons/toml.svg style=width:30px>TOML</span><span class="chip">XML</span><span class="chip"><img src=../pictures/icons/markdown.svg style=width:30px>Markdown</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-data.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-lite" style="--acc:#7FB77E">
+<div class="tag" style="color:#7FB77E"><i style="background:#7FB77E"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#7FB77E">Lite</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">Every language in one IDE, with a Website window to write release notes and publish a site.</p>
+<div class="chips"><span class="chip">Every language in one IDE</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-lite.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-academy" style="--acc:#5FC9B9">
+<div class="tag" style="color:#5FC9B9"><i style="background:#5FC9B9"></i>Education edition · 5.0 Beta</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#5FC9B9">Academy</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">The education edition: a learning app with tutorials, examples you run in one click and quick quizzes. No Git, debugger or build tools to get in the way.</p>
+<div class="chips"><span class="chip"><img src=../pictures/icons/python.svg style=width:30px>Python</span><span class="chip"><img src=../pictures/icons/rust.svg style=width:30px>Rust</span><span class="chip"><img src=../pictures/icons/html.svg style=width:30px>HTML</span><span class="chip"><img src=../pictures/icons/css.svg style=width:30px>CSS</span><span class="chip"><img src=../pictures/icons/javascript.svg style=width:30px>JavaScript</span></div>
+<div class="shot app" style="left:870px;top:50%;transform:translateY(-50%);width:980px"><img src="../pictures/app-academy.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><section class="card" id="ide-pad" style="--acc:#E8B04B">
+<div class="tag" style="color:#E8B04B"><i style="background:#E8B04B"></i>Daedalus</div>
+<h1 style="font-size:120px">Daedalus<br><span style="color:#E8B04B">Pad</span></h1>
+<p class="sub" style="max-width:640px;font-size:31px">A fast, light text editor for the times an IDE is too much.</p>
+<div class="chips"><span class="chip">Windows</span><span class="chip">macOS</span><span class="chip">Linux</span></div>
+<div class="shot app" style="left:950px;top:50%;transform:translateY(-50%);width:900px"><img src="../pictures/app-pad.png"></div>
+<div class="brand"><img src="../pictures/wordmark-light.svg" style="height:48px"></div></section><script>
+document.fonts.ready.then(()=>{
+ for (const pre of document.querySelectorAll('.code pre')) {
+   const box = pre.parentElement; let fs = 19.5;
+   while (pre.scrollWidth + 70 > box.clientWidth && fs > 15) { fs -= 0.5; pre.style.fontSize = fs + 'px'; pre.previousElementSibling.style.fontSize = fs + 'px'; }
+ }
+ for (const h of document.querySelectorAll('.card h1')) {
+   let fs = parseFloat(getComputedStyle(h).fontSize);
+   for (const sp of h.querySelectorAll('span')) while (sp.getBoundingClientRect().right > 840 && fs > 60) { fs -= 2; h.style.fontSize = fs + 'px'; }
+ }
+ document.body.dataset.fitted = '1';
+});
+</script></body></html>
